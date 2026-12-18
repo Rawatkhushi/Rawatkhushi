@@ -1,24 +1,33 @@
-<h2>Hey, Khushi this side</h2>
+# Khushi Rawat
 
-<h3>Languages and Tools I Use</h3>
+Computer Science undergraduate
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="42" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="42" alt="HTML5"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="42" alt="Git"/>
-</p>
+I build practical machine learning and backend projects in Python and Java, with a focus on turning models and data tools into working applications.
 
-<h3>Where to find me</h3>
+**LinkedIn:** [linkedin.com/in/your-id](https://linkedin.com/in/rawatkhushi)
 
-[![Twitter](https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419)](https://twitter.com/itskhushirawat)  
-[![LinkedIn](https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6)](https://www.linkedin.com/in/rawatkhushi)
+---
 
-<div align="center">
+## Current
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Rawatkhushi&theme=tokyonight)
+- Pursuing B.Tech in Computer Science Engineering at Galgotias University (2023 – 2027), CGPA 9.37
+- Outreach Lead at Google Developers Group on Campus (2025-2026)
+- Building ML and data projects with Python, FastAPI, and Streamlit
 
-</div>
+---
 
+## Technologies
 
+**Languages:** Python Java SQL
+**ML & Data:** Scikit-learn Pandas NumPy
+**Backend:** FastAPI Pydantic
+**Frontend:** HTML CSS Streamlit React
+**Tools:** Git GitHub VS Code
+
+---
+
+## Contact Me
+
+- LinkedIn: [linkedin.com/in/your-id](https://linkedin.com/in/rawatkhushi)
+- LeetCode: [leetcode.com/your-username](https://leetcode.com/rawatkhushi004)
+- Email: [rawatkhushi004@gmail.com](mailto:rawatkhushi004@gmail.com)

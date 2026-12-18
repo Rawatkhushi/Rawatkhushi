@@ -4,8 +4,6 @@ Computer Science undergraduate
 
 I build practical machine learning and backend projects in Python and Java, with a focus on turning models and data tools into working applications.
 
-**LinkedIn:** (https://linkedin.com/in/rawatkhushi)
-
 – Outreach Lead at Google Developers Group on Campus (2025-2026)
 – Building ML and data projects with Python, FastAPI, and Streamlit
 

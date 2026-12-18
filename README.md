@@ -6,13 +6,8 @@ I build practical machine learning and backend projects in Python and Java, with
 
 **LinkedIn:** [linkedin.com/in/your-id](https://linkedin.com/in/rawatkhushi)
 
----
-
-## Current
-
-- Pursuing B.Tech in Computer Science Engineering at Galgotias University (2023 – 2027), CGPA 9.37
-- Outreach Lead at Google Developers Group on Campus (2025-2026)
-- Building ML and data projects with Python, FastAPI, and Streamlit
+Outreach Lead at Google Developers Group on Campus (2025-2026)
+Building ML and data projects with Python, FastAPI, and Streamlit
 
 ---
 
